@@ -1,0 +1,28 @@
+{
+  "files": {
+    "build.py": "bfb366b07d65805eb81d37bc9e5d9328d6d9805f37c2ffdb8286bd34c897b04a",
+    "LICENSE": "1569586c389171d91787d154fcc61fda7f884812ebc9854855e683850a124724",
+    "SOURCES.md": "f7d9a6f5cbb71c4068b9104fcb82b1cc7067e67cf9f7989f8078cb085bbce2ea",
+    "QUALITY.md": "f6ad791577c7723e0b4578f650b66b898d11cfa03bdd1a6b9e14f036b77d5ce8",
+    "README.md": "e3902a3ac7fb63600e16993168b9d9135992410986ce7d129082cdf4133e334f",
+    "FINDINGS.md": "b4827e3c1ffe577febd8627b921a205c3ea177cafe36173c437b411501e7a6ba",
+    "wait_for_artifact.py": "09a93b9229fc24c12dc1af2f491efe763ba3f2a4ad3188c97fd3e5d72b94258b",
+    "NOTICE.md": "7f82cebbf90d5d08753156f95b10a017068c5053e0dc8e766b0d183ed3ce4b89",
+    "study/seal.json": "56946dde507cd35ba57ac6e25498427ebee473118880205b1d9cad16817c3652",
+    "study/inputs.json": "8e6ef1c19b01658d93ad49619684149b140bd3d3ae78bf7945c82684bdfd5c73",
+    "study/PROTOCOL.md": "b3f5317c60158fb4171b898d1ca4e16e06f63fbdf65552df127f3ea7b35b515c",
+    "analysis/browser-math-check.json": "af1dae961e0f4b42bc94efb99e6c747fe3e9fd8fd6ebcb8e77779b7062011d8f",
+    "analysis/validation.json": "d664997618eddf5180a76d8fe1881d4773583bbfaba2325db01349391021d6c2",
+    "website/study.json": "bb5cfad7175f38805e615eb4dc8ca6029a182ebb2f240c16534cdf88a314083b",
+    "website/index.html": "b2d8843fe26b46d8af9df1e43e9100188541b3bc460924df57d789416de76681",
+    "website/404.html": "b923be151df4b11c3140b45920e2ff580751ac8be2af4f2e97ab7c1414409ccf",
+    "website/style.css": "e8c0387ca8bc26306ee1fdfa9d79fffe80f23e8b41e754ee194b02a21d12b3ce",
+    "website/app.0a5948d766798c02.js": "0a5948d766798c02a4ab850dbb1f01b2730ae1dd301811ec017f8557f7f187d9",
+    "code/run.py": "f12c62b1f117a8184a5bf61937b2b62818aa24ea17b4d129c49ac2a30a9d43ba",
+    "code/check.py": "fc59c744e440ce3167ee9c4318a8069104ed420f9ec67d9327e15ee64a836d31",
+    "results/study.json": "bb5cfad7175f38805e615eb4dc8ca6029a182ebb2f240c16534cdf88a314083b",
+    "src/app.js": "0a5948d766798c02a4ab850dbb1f01b2730ae1dd301811ec017f8557f7f187d9",
+    ".github/workflows/pages.yml": "a2531183aa955dfe5bf94d14f883c4566d78ddeb929534ef98e4da8499f1b1ff"
+  },
+  "scope": "SHA256 of allowlisted files before commit; manifest excludes itself"
+}

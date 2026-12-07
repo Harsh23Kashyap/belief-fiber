@@ -1,0 +1,8 @@
+# Sources and boundaries
+
+- Rodriguez, Juan Diego; Zhang, Jocelyn; Erk, Katrin; Durrett, Greg. *Improving LLMs via Validator-to-Generator Alignment*, EMNLP 2026, pp. 54769–54786. https://aclanthology.org/2026.emnlp-main.2411/ — full 18-page PDF read through Appendices A–G and references; all 11 figures and nine tables visually inspected. Equation 4 provides the exact identity; Equation 8 drops the unobserved residual under an approximation. Training Equations 9–13 and experimental claims are not reproduced here.
+- Acquired PDF SHA256: 26712c5b59d630f8f5778bc9427cb745e28d3096e083196714ee74e5379be1a3. Paper assets remain private; no redistribution license is asserted.
+- Linked repository https://github.com/juand-r/flora at c7f1b1f602fe600a3663b544b5cc1885e12de9c2: the complete untruncated tree contains one file, LICENSE (MIT, Juan Diego Rodriguez 2026). Main was the only branch; no tags or releases were available at inspection. README returned 404. No training code, data or scores were available to inspect or run. This is an availability limitation, not proof of future repository contents.
+- Official current faculty profile: https://www.cics.umass.edu/about/directory/katrin-erk — joint Linguistics/Computer Science professor. Homepage https://www.katrinerk.com/ and publication list https://www.katrinerk.com/publications provide research context. A faculty listing does not establish an MS project opening or funding.
+
+Source discrepancies are preserved in the private reading ledger. Some broad captions do not hold uniformly across every displayed cell; the companion does not treat selected gains as uniform. Our 189-case census is independent of all paper model evaluations.
