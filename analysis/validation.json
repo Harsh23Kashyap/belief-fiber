@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "coverage": {
+    "theorem_identities": 567,
+    "inverse_vertices": 378,
+    "sharp_pair_intervals": 567,
+    "scaled_frequency_controls": 189,
+    "reversal_controls": 189,
+    "fixed_cardinality_controls": 14
+  },
+  "corruptions": {
+    "observable": {
+      "rejected": true,
+      "reason": "observable mismatch"
+    },
+    "vertex-mass": {
+      "rejected": true,
+      "reason": "vertex set mismatch"
+    },
+    "bound-endpoint": {
+      "rejected": true,
+      "reason": "bound endpoint mismatch"
+    },
+    "missing-case": {
+      "rejected": true,
+      "reason": "case missing"
+    }
+  },
+  "seconds": 0.10795895800038124,
+  "raw_sha256": "bb5cfad7175f38805e615eb4dc8ca6029a182ebb2f240c16534cdf88a314083b"
+}
